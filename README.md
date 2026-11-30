@@ -8,4 +8,4 @@ I build hands-on enterprise home labs to practice real-world identity management
 * **Identity & Access Management:** Active Directory (AD DS), Group Policy (GPO), DNS, Microsoft 365 / Entra ID  
   ↳ *Lab Proof:* 02. Cloud Administration: Microsoft 365 & Entra ID Provisioning
 * **Support & Troubleshooting:** Ticketing Workflows, Account Provisioning, Network Diagnostics (`ipconfig`, `ping`, `gpupdate`)  
-  ↳ *Lab Proof:* 03. IT Operations: Help Desk Ticketing & Incident Report
+  ↳ *Lab Proof:* 03. IT Operations: Help Desk Ticketing & Incident Repor
