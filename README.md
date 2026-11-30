@@ -11,3 +11,5 @@ I build hands-on enterprise home labs to practice real-world identity management
   ↳ *Lab Proof:* 03. IT Operations: Help Desk Ticketing & Incident Report
 
 **Certifications:**
+
+* CompTIA A+
